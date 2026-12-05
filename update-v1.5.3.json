@@ -1,0 +1,1 @@
+{"version":"1.5.3","url":"https://raw.githubusercontent.com/markokay-design/kbox-updates/main/kbox-v1.5.3-ota.bin","md5":"e85edb835ab8da02f6f93c963e968595","size":1578992,"notes":"Widens standard limits to cut false alarms, waits 10 min before alarming and 15 min after start, and pauses checks for 5 min after a defrost."}
