@@ -1,0 +1,1 @@
+{"version": "1.6.5", "url": "https://raw.githubusercontent.com/markokay-design/kbox-updates/main/test-v1.6.5/kbox-v1.6.5-ota.bin", "md5": "1f33dd01127b5467eb2e6e2db7e56179", "size": 1512496, "notes": "Short-run alarm: 2 bad runs in a row send the alarm (for systems with short runs). Alarms no longer clear just because the unit shut off. New runtime report push every 3 days."}
