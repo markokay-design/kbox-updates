@@ -1,0 +1,1 @@
+{"version": "1.6.8-dev2", "url": "https://raw.githubusercontent.com/markokay-design/kbox-updates/main/test-v1.6.8-dev2/kbox-v1.6.8-dev2-ota.bin", "md5": "8827685830761a139ff2dc104e0837d9", "size": 1544032, "notes": "TEST ONLY. Remote temperatures: reply to status in ntfy, optional ThingSpeak upload. Wi-Fi online and Wi-Fi back pushes."}
