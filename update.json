@@ -1,1 +1,1 @@
-{"version": "1.6.11", "url": "https://raw.githubusercontent.com/markokay-design/kbox-updates/main/kbox-v1.6.11-ota.bin", "md5": "07d8aa77e81edd5df197e995c12e8eda", "size": 1571440, "notes": "Changed default alarm watch timer from 10 minutes to 5 minutes (11 min cold start, 5 min mid-run) and updated Setup Guide."}
+{"version": "1.6.12", "url": "https://raw.githubusercontent.com/markokay-design/kbox-updates/main/kbox-v1.6.12-ota.bin", "md5": "afa408ce36643b7ebfa15d8716ed835a", "size": 1567728, "notes": "Remove ThingSpeak option from firmware and Settings page"}
