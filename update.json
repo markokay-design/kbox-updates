@@ -1,1 +1,7 @@
-{"version":"1.6.17","url":"https://raw.githubusercontent.com/markokay-design/kbox-updates/main/kbox-v1.6.17-ota.bin","md5":"dd1b54fd94832f69e118678a48d7a881","size":1595440,"notes":"Fixes a clock-math bug in the loop watchdog and webpage guard that caused unexpected software restarts every few minutes. Also improves the status label right after a reboot (shows Checking - just booted instead of Off - unit shut down while checking the lines) and picks up an already-running steady heating cycle right away."}
+{
+  "version": "1.6.18",
+  "url": "https://raw.githubusercontent.com/markokay-design/kbox-updates/main/kbox-v1.6.18-ota.bin",
+  "md5": "1512cb77dc42081e3e113104c2d4ad92",
+  "size": 1601040,
+  "notes": "K-Box 1.6.18: retries failed red alarm pushes every 15 min and after Wi-Fi reconnects; rejoins saved Wi-Fi automatically after a power outage; stops heating runs or shutoffs from falsely clearing open cooling, backup strips, or Y-wire alarms; catches cycling backup heat strips with a 90-min rolling window; fixes 35F freeze/low-side boundary flicker; expires stale outdoor temperature after 2 hours; adds AC with electric heat system type (optional kW & AC tons); uses longer random default alert codes on brand-new boxes (existing boxes unchanged); updates Help and Setup Guide wording."
+}
