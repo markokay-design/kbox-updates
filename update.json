@@ -1,7 +1,7 @@
 {
-  "version": "1.6.18",
-  "url": "https://raw.githubusercontent.com/markokay-design/kbox-updates/main/kbox-v1.6.18-ota.bin",
-  "md5": "1512cb77dc42081e3e113104c2d4ad92",
-  "size": 1601040,
-  "notes": "K-Box 1.6.18: retries failed red alarm pushes every 15 min and after Wi-Fi reconnects; rejoins saved Wi-Fi automatically after a power outage; stops heating runs or shutoffs from falsely clearing open cooling, backup strips, or Y-wire alarms; catches cycling backup heat strips with a 90-min rolling window; fixes 35F freeze/low-side boundary flicker; expires stale outdoor temperature after 2 hours; adds AC with electric heat system type (optional kW & AC tons); uses longer random default alert codes on brand-new boxes (existing boxes unchanged); updates Help and Setup Guide wording."
+  "version": "1.6.19",
+  "url": "https://raw.githubusercontent.com/markokay-design/kbox-updates/main/kbox-v1.6.19-ota.bin",
+  "md5": "eeb08896b1cb9b822ab9b95426d58705",
+  "size": 1607376,
+  "notes": "K-Box 1.6.19: moves outdoor weather fetches off the main loop and hardens the web server to stop silent watchdog restarts; records the last restart source in diagnostics; saves the last 10 finished runs to flash so the run list and Avg Delta T chart survive restarts and updates; upgrades graph history to 1-minute resolution (full 24 hours) with live readings and live Delta T; adds mode-aware Goal ranges inside the T1 and T2 boxes on Status; clarifies big line (hot gas) and small line (liquid) labels in Settings."
 }
