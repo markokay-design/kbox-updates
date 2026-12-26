@@ -1,7 +1,7 @@
 {
-  "version": "1.6.20",
-  "url": "https://raw.githubusercontent.com/markokay-design/kbox-updates/main/kbox-v1.6.20-ota.bin",
-  "md5": "3a929b0a5dc706e894f7920e78837e37",
-  "size": 1608096,
-  "notes": "K-Box 1.6.20: fixes the run history list staying blank when 1-minute graph history grows large by loading /api/cycles first and independently of /api/history, sequencing initial page-load requests, and hardening chunked streaming in /api/history and /log.csv with client timeouts, disconnect checks, and yields; lowers the default heat pump heating liquid-line floor (liqMin) from 10F to 5F to eliminate false yellow warnings on healthy heating runs."
+  "version": "1.6.21",
+  "url": "https://raw.githubusercontent.com/markokay-design/kbox-updates/main/kbox-v1.6.21-ota.bin",
+  "md5": "161a16bb8fe3e4f63177c811d30a25df",
+  "size": 1613952,
+  "notes": "K-Box 1.6.21: the ntfy reply to status is now a short plain-English summary with runs, average Delta T and yellow/red alarms for the last 24 hours and last 3 days, plus recent run times, from a 72-hour rolling log saved in flash and seeded from the saved runs on the first boot; the previous full technical reply is available by sending detail."
 }
