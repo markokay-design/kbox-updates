@@ -1,7 +1,7 @@
 {
-  "version": "1.6.19",
-  "url": "https://raw.githubusercontent.com/markokay-design/kbox-updates/main/kbox-v1.6.19-ota.bin",
-  "md5": "eeb08896b1cb9b822ab9b95426d58705",
-  "size": 1607376,
-  "notes": "K-Box 1.6.19: moves outdoor weather fetches off the main loop and hardens the web server to stop silent watchdog restarts; records the last restart source in diagnostics; saves the last 10 finished runs to flash so the run list and Avg Delta T chart survive restarts and updates; upgrades graph history to 1-minute resolution (full 24 hours) with live readings and live Delta T; adds mode-aware Goal ranges inside the T1 and T2 boxes on Status; clarifies big line (hot gas) and small line (liquid) labels in Settings."
+  "version": "1.6.20",
+  "url": "https://raw.githubusercontent.com/markokay-design/kbox-updates/main/kbox-v1.6.20-ota.bin",
+  "md5": "3a929b0a5dc706e894f7920e78837e37",
+  "size": 1608096,
+  "notes": "K-Box 1.6.20: fixes the run history list staying blank when 1-minute graph history grows large by loading /api/cycles first and independently of /api/history, sequencing initial page-load requests, and hardening chunked streaming in /api/history and /log.csv with client timeouts, disconnect checks, and yields; lowers the default heat pump heating liquid-line floor (liqMin) from 10F to 5F to eliminate false yellow warnings on healthy heating runs."
 }
