@@ -1,7 +1,7 @@
 {
-  "version": "1.6.22",
-  "url": "https://raw.githubusercontent.com/markokay-design/kbox-updates/main/kbox-v1.6.22-ota.bin",
-  "md5": "b640997409a75fbd2ee8b127ec3c18f8",
-  "size": 1616864,
-  "notes": "K-Box 1.6.22: backup heat strips running in mild weather (check 11) is now a yellow information notice, Backup heat strips running, instead of a red Service needed alarm; it clears after 3 minutes of healthy heat pump heat, when cooling runs, or when the 90-minute strips total is back to zero. New check 22 compares the live Delta T with the average of the last 3 to 10 finished runs in the same mode: more than 6F off for 2 minutes shows a yellow caution, and for 10 minutes a red alarm (heat pump heating flags only a drop below the average). Saved run averages no longer include the up-to-90-second shutdown coast-down. Saved runs and settings are kept."
+  "version": "1.6.23",
+  "url": "https://raw.githubusercontent.com/markokay-design/kbox-updates/main/kbox-v1.6.23-ota.bin",
+  "md5": "fae19190f1eed52883ae8186d4840bc2",
+  "size": 1619168,
+  "notes": "K-Box 1.6.23: the ntfy reply to status now describes each run in plain English, with how long it ran, how long it was off, and its Delta T compared with the expected Delta T for that mode, plus daily averages for the last 3 days. The live web page shows the expected Delta T beside the current Delta T. Saved runs and settings are kept."
 }
