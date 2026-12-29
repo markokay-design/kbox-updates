@@ -1,7 +1,7 @@
 {
-  "version": "1.6.24",
-  "url": "https://raw.githubusercontent.com/markokay-design/kbox-updates/main/kbox-v1.6.24-ota.bin",
-  "md5": "8ec081fef2c99fdf376b841816777330",
-  "size": 1624048,
-  "notes": "K-Box 1.6.24: the ntfy reply to status now shows the total run time for the last 24 hours and the last 3 days, split into daytime (6 AM-6 PM) and nighttime (6 PM-6 AM), along with the outside temperature reported for the local ZIP code and daily run times. Saved runs and settings are kept."
+  "version": "1.6.25",
+  "url": "https://raw.githubusercontent.com/markokay-design/kbox-updates/main/kbox-v1.6.25-ota.bin",
+  "md5": "7585c5f0b58598ca4c0368da93ef1fcf",
+  "size": 1626736,
+  "notes": "K-Box 1.6.25: the Status tab of the K-Box web page now shows the same summary as the ntfy reply to status. Run time for hours before the run-time history started is estimated and shown with \"about\". Saved runs and settings are kept."
 }
