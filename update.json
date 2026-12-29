@@ -1,7 +1,7 @@
 {
-  "version": "1.6.23",
-  "url": "https://raw.githubusercontent.com/markokay-design/kbox-updates/main/kbox-v1.6.23-ota.bin",
-  "md5": "fae19190f1eed52883ae8186d4840bc2",
-  "size": 1619168,
-  "notes": "K-Box 1.6.23: the ntfy reply to status now describes each run in plain English, with how long it ran, how long it was off, and its Delta T compared with the expected Delta T for that mode, plus daily averages for the last 3 days. The live web page shows the expected Delta T beside the current Delta T. Saved runs and settings are kept."
+  "version": "1.6.24",
+  "url": "https://raw.githubusercontent.com/markokay-design/kbox-updates/main/kbox-v1.6.24-ota.bin",
+  "md5": "8ec081fef2c99fdf376b841816777330",
+  "size": 1624048,
+  "notes": "K-Box 1.6.24: the ntfy reply to status now shows the total run time for the last 24 hours and the last 3 days, split into daytime (6 AM-6 PM) and nighttime (6 PM-6 AM), along with the outside temperature reported for the local ZIP code and daily run times. Saved runs and settings are kept."
 }
