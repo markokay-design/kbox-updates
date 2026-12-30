@@ -1,7 +1,7 @@
 {
-  "version": "1.6.25",
-  "url": "https://raw.githubusercontent.com/markokay-design/kbox-updates/main/kbox-v1.6.25-ota.bin",
-  "md5": "7585c5f0b58598ca4c0368da93ef1fcf",
-  "size": 1626736,
-  "notes": "K-Box 1.6.25: the Status tab of the K-Box web page now shows the same summary as the ntfy reply to status. Run time for hours before the run-time history started is estimated and shown with \"about\". Saved runs and settings are kept."
+  "version": "1.6.26",
+  "url": "https://raw.githubusercontent.com/markokay-design/kbox-updates/main/kbox-v1.6.26-ota.bin",
+  "md5": "27c51f0702a9eb9ee52d4ea0a76ec996",
+  "size": 1630304,
+  "notes": "K-Box 1.6.26: when the heat pump is heating and the Delta T is much higher than expected, an informational note says the backup heat strips are most likely on, with the outside temperature. This note is not an alarm. Alarm messages now say big line (hot gas) and small line (liquid), and show a decimal when a reading is close to its limit. Saved runs and settings are kept."
 }
