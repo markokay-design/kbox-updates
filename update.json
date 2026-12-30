@@ -1,7 +1,7 @@
 {
-  "version": "1.6.26",
-  "url": "https://raw.githubusercontent.com/markokay-design/kbox-updates/main/kbox-v1.6.26-ota.bin",
-  "md5": "27c51f0702a9eb9ee52d4ea0a76ec996",
-  "size": 1630304,
-  "notes": "K-Box 1.6.26: when the heat pump is heating and the Delta T is much higher than expected, an informational note says the backup heat strips are most likely on, with the outside temperature. This note is not an alarm. Alarm messages now say big line (hot gas) and small line (liquid), and show a decimal when a reading is close to its limit. Saved runs and settings are kept."
+  "version": "1.6.27",
+  "url": "https://raw.githubusercontent.com/markokay-design/kbox-updates/main/kbox-v1.6.27-ota.bin",
+  "md5": "5f8be3306dd06f1a10c9ed27e6c23e69",
+  "size": 1631648,
+  "notes": "K-Box 1.6.27: the K-Box web page now calls the lines T1 Big line and T2 Small line. The hotter line is shown in red and the colder line in blue after the difference stays at least 5F for 2 minutes. Alarms and notifications are unchanged. Saved runs and settings are kept."
 }
