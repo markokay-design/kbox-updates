@@ -1,7 +1,7 @@
 {
-  "version": "1.6.27",
-  "url": "https://raw.githubusercontent.com/markokay-design/kbox-updates/main/kbox-v1.6.27-ota.bin",
-  "md5": "5f8be3306dd06f1a10c9ed27e6c23e69",
-  "size": 1631648,
-  "notes": "K-Box 1.6.27: the K-Box web page now calls the lines T1 Big line and T2 Small line. The hotter line is shown in red and the colder line in blue after the difference stays at least 5F for 2 minutes. Alarms and notifications are unchanged. Saved runs and settings are kept."
+  "version": "1.6.28",
+  "url": "https://raw.githubusercontent.com/markokay-design/kbox-updates/main/kbox-v1.6.28-ota.bin",
+  "md5": "7d2603f2f72622e9e8e8754e6b7eb3e1",
+  "size": 1631904,
+  "notes": "K-Box 1.6.28: the status summary now shows LAST RUN, RECENT RUNS, LAST 24 HOURS, then LAST 3 DAYS. Saved runs and settings are kept."
 }
