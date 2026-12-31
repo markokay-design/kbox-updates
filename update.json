@@ -1,7 +1,7 @@
 {
-  "version": "1.6.28",
-  "url": "https://raw.githubusercontent.com/markokay-design/kbox-updates/main/kbox-v1.6.28-ota.bin",
-  "md5": "7d2603f2f72622e9e8e8754e6b7eb3e1",
-  "size": 1631904,
-  "notes": "K-Box 1.6.28: the status summary now shows LAST RUN, RECENT RUNS, LAST 24 HOURS, then LAST 3 DAYS. Saved runs and settings are kept."
+  "version": "1.6.29",
+  "url": "https://raw.githubusercontent.com/markokay-design/kbox-updates/main/kbox-v1.6.29-ota.bin",
+  "md5": "fdf8c679c623a0aed17935c149726c68",
+  "size": 1632464,
+  "notes": "K-Box 1.6.29: the status shows RUNNING NOW during a run. The web page colors Daytime and Nighttime under LAST 3 DAYS. Saved runs and settings are kept."
 }
